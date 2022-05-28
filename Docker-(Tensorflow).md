@@ -14,4 +14,5 @@
 
 ### **5. pull docker image** 
 https://www.tensorflow.org/install/docker?hl=zh-cn
+
 `docker pull tensorflow/tensorflow:devel-gpu`
