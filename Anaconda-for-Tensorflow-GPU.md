@@ -1,10 +1,10 @@
-### **1.  download conda package**
+### **1.  download conda**
 `wget https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/Anaconda3-2021.11-Linux-x86_64.sh`
 
 ### **2. install conda**
 `bash Anaconda3-2021.11-Linux-x86_64.sh`
 
-### **3. enable modified environmental variables**
+### **3. enable environmental variables**
 `source ~/.bashrc`
 
 ### **4. update conda**
