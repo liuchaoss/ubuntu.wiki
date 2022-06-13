@@ -15,7 +15,32 @@ systemctl status docker.service
 
 ***
 
-### 2. run first example with alpine linux
+### 2. change the source
+https://www.jianshu.com/p/dfd30e94b517
+
+docker China: https://registry.docker-cn.com
+
+NTES: http://hub-mirror.c.163.com
+
+USTC: https://docker.mirrors.ustc.edu.cn
+
+```
+# modify the config
+sudo vi /etc/docker/daemon.json
+
+# enable config
+sudo systemctl daemon-reload
+
+# restart docker
+sudo service docker restart
+
+# test docker
+docker search nginx
+```
+
+***
+
+### 3. run first example with alpine linux
 https://github.com/docker/labs/blob/master/beginner/chapters/alpine.md#10-running-your-first-container
 ```
 # pull the alpine linux
@@ -36,7 +61,7 @@ docker image rm alpine
 
 ***
 
-### 3. run web apps with docker
+### 4. run web apps with docker
 https://github.com/docker/labs/blob/master/beginner/chapters/webapps.md
 
 ```
@@ -68,7 +93,7 @@ docker run --name static-site-2 -e AUTHOR="Your Name" -d -p 8888:80 dockersample
 
 *** 
 
-### 4. create an image with Python Flask app
+### 5. create an image with Python Flask app
 
 ```
 
