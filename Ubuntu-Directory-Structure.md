@@ -1,3 +1,5 @@
+https://help.ubuntu.com/community/LinuxFilesystemTreeOverview
+
 ### **/bin: terminal commands** 
 
 most commonly used terminal commands, e.g., ls, mount, rm, etc.
