@@ -1,15 +1,32 @@
-### install docker
+### install and uninstall docker
 https://docs.docker.com/engine/install/ubuntu/
 ```
-# install
+# install docker
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 
-# uninstall
+# uninstall docker
 sudo apt-get purge docker-ce docker-ce-cli containerd.io docker-compose-plugin
 sudo rm -rf /var/lib/docker
 sudo rm -rf /var/lib/containerd
 
-# check
+# check service
 systemctl status docker.service
+```
+
+### run first example
+```
+# pull the alpine linux
+docker pull alpine
+
+# check the docker images
+docker images
+
+# run alpine with a command
+docker run alpine ls -l
+
+# run alpine interactively, stop with exit() or Ctrl+D
+docker run -it alpine
+
+
 ```
 
