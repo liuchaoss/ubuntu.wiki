@@ -21,7 +21,7 @@
 `conda create -n tensorflow python=3.6`
 
 ### **7. activate tensorflow environment**
-`condata activate tensorflow`
+`conda activate tensorflow`
 
 ### **8. conda install GPU version of tensorflow**
 `conda install -c anaconda tensorflow-gpu`
