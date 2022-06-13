@@ -1,13 +1,16 @@
-### ***1. manipulate disk partition table***
+### ***1. check disk***
+```
+# show disk usage
+df -h
 
-`sudo fdisk -l`
+# manipulate disk partition table
+sudo fdisk -l
 
-### ***2. list block devices***
+# list block devices
+lsblk
+```
 
-`lsblk`
-
-### ***3. mount diks***
-
+### ***2. mount disk***
 ```
 # create path
 mkdir /disk/
@@ -22,3 +25,17 @@ sudo mount /dev/sda /diska/
 sudo chown your-user /diska/
 ```
 
+### ***3. mount disk permanently***
+```
+# check status
+sudo blkid
+
+# edit the file system table
+sudo vi /etc/fstab
+
+# add mount info at the end of the file fstab:
+/etc/sda /diska ext4 defaults 0 0
+
+# restart the machine
+shutdown -r now
+```
