@@ -13,7 +13,9 @@ sudo rm -rf /var/lib/containerd
 systemctl status docker.service
 ```
 
-### run first example
+***
+
+### run first example with alpine linux
 https://github.com/docker/labs/blob/master/beginner/chapters/alpine.md#10-running-your-first-container
 ```
 # pull the alpine linux
@@ -27,7 +29,36 @@ docker run alpine ls -l
 
 # run alpine interactively, stop with exit() or Ctrl+D
 docker run -it alpine
-
-
 ```
 
+***
+
+### web apps with docker
+https://github.com/docker/labs/blob/master/beginner/chapters/webapps.md
+
+```
+# pull images
+docker pull dockersamples/static-site`
+
+# run the image in detached mode with container name static-site, pass environment AUTHOR with chaos
+docker run --name static-site -e AUTHOR=chaos -d dockersamples/static-site
+
+# check the process
+docker ps
+
+# check port
+docker port static-site
+
+# check the website
+http://localhost:port
+
+# stop and remove the container
+docker stop static-site
+docker rm static-site
+
+# a shortcut to remove the container
+docker rm -f static-site
+
+# setting server port 80 to the docker port 8888
+docker run --name static-site-2 -e AUTHOR="Your Name" -d -p 8888:80 dockersamples/static-site
+```
