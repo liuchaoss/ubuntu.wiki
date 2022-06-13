@@ -14,6 +14,7 @@ systemctl status docker.service
 ```
 
 ### run first example
+https://github.com/docker/labs/blob/master/beginner/chapters/alpine.md#10-running-your-first-container
 ```
 # pull the alpine linux
 docker pull alpine
