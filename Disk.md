@@ -1,4 +1,4 @@
-### ***1. manipulate disk partition table ***
+### ***1. manipulate disk partition table***
 
 `sudo fdisk -l`
 
