@@ -1,4 +1,4 @@
-### install and uninstall docker
+### 1. install and uninstall docker
 https://docs.docker.com/engine/install/ubuntu/
 ```
 # install docker
@@ -15,7 +15,7 @@ systemctl status docker.service
 
 ***
 
-### run first example with alpine linux
+### 2. run first example with alpine linux
 https://github.com/docker/labs/blob/master/beginner/chapters/alpine.md#10-running-your-first-container
 ```
 # pull the alpine linux
@@ -29,11 +29,14 @@ docker run alpine ls -l
 
 # run alpine interactively, stop with exit() or Ctrl+D
 docker run -it alpine
+
+# remove image
+docker image rm alpine
 ```
 
 ***
 
-### web apps with docker
+### 3. run web apps with docker
 https://github.com/docker/labs/blob/master/beginner/chapters/webapps.md
 
 ```
@@ -61,4 +64,12 @@ docker rm -f static-site
 
 # setting server port 80 to the docker port 8888
 docker run --name static-site-2 -e AUTHOR="Your Name" -d -p 8888:80 dockersamples/static-site
+```
+
+*** 
+
+### 4. create an image with Python Flask app
+
+```
+
 ```
