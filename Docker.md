@@ -18,7 +18,7 @@ systemctl status docker.service
 ### 2. change the source
 https://www.jianshu.com/p/dfd30e94b517
 
-docker China: https://registry.docker-cn.com
+Docker China: https://registry.docker-cn.com
 
 NTES: http://hub-mirror.c.163.com
 
@@ -96,5 +96,20 @@ docker run --name static-site-2 -e AUTHOR="Your Name" -d -p 8888:80 dockersample
 ### 5. create an image with Python Flask app
 
 ```
+# get source code and Dockerfile
+git clone https://github.com/liuchaoss/ubuntu/tree/main/flask
 
+# run the image
+docker run -p 8888:5000 --name myfirstapp liuchaoss/myfirstapp
+
+# check the HTML
+http://localhost:8888
+
+# push image on https://hub.docker.dom
+docker login
+docker push liuchaoss/myfirstapp
+
+# stop image
+docker stop myfirstapp
+docker rm myfirstapp
 ```
