@@ -1,3 +1,6 @@
+### **0. install driver**
+https://itsubuntu.com/how-to-install-nvidia-drivers-on-ubuntu-22-04-lts/
+
 ### **1.  download conda**
 `wget https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/Anaconda3-2021.11-Linux-x86_64.sh`
 
