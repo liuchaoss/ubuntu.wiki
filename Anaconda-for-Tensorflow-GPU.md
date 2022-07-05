@@ -1,41 +1,69 @@
-### **0. install driver**
-https://itsubuntu.com/how-to-install-nvidia-drivers-on-ubuntu-22-04-lts/
+### **1. install driver**
+```
+# update to get the latest driver
+sudo apt update
+sudo apt upgrade
 
-### **1.  download conda**
-`wget https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/Anaconda3-2021.11-Linux-x86_64.sh`
+# search driver
+apt search nvidia-driver
 
-### **2. install conda**
-`bash Anaconda3-2021.11-Linux-x86_64.sh`
+# install driver
+sudo apt install [driver_model_name]
 
-### **3. enable environmental variables**
-`source ~/.bashrc`
+# reboot
+sudo shutdown -r now
 
-### **4. update conda**
-`conda update -n base -c defaults conda`
+# check the driver
+nvidia-smi
+```
 
-### **5. change conda source**
-`conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/`
+### **2.  install and configure conda**
+```
+# download conda
+wget https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/Anaconda3-2021.11-Linux-x86_64.sh
 
-`conda config --set show_channel_urls yes`
+# install conda
+bash Anaconda3-2021.11-Linux-x86_64.sh
 
-`conda config --show channels`
+# enable environmental variables
+source ~/.bashrc
 
-### **6. using conda to create a python3.6 environment named tensorflow**
-`conda create -n tensorflow python=3.6`
+# update conda
+conda update -n base -c defaults conda
 
-### **7. activate tensorflow environment**
-`conda activate tensorflow`
+# change conda source
+conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/
+conda config --set show_channel_urls yes
+conda config --show channels
+```
 
-### **8. conda install GPU version of tensorflow**
-`conda install -c anaconda tensorflow-gpu`
+### **3. create conda environment**
+```
+# using conda to create a python3.6 environment named tensorflow
+conda create -n tensorflow python=3.6
 
-### **9. check the cudatoolkit and cudnn if the installation is successed**
-`conda list`
+# activate tensorflow environment
+conda activate tensorflow
+
+# conda install GPU version of tensorflow
+conda install -c anaconda tensorflow-gpu
+
+# check the cudatoolkit and cudnn if the installation is successed
+conda list
+```
 
 ### **10. test tensorflow-gpu**
 ```
+# show conda environment
+conda env list
+
+# activate environment
+conda activate 
+
+# run python code
+python
+
 import tensorflow as tf
-#查看tensorflow版本
 print(tf.__version__)
 print('GPU', tf.test.is_gpu_available())
 a = tf.constant(2.0)
