@@ -52,7 +52,7 @@ conda install -c anaconda tensorflow-gpu
 conda list
 ```
 
-### **10. test tensorflow-gpu**
+### **4. test tensorflow-gpu**
 ```
 # show conda environment
 conda env list
