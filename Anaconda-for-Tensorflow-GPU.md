@@ -1,6 +1,6 @@
 ### **1. install driver**
 ```
-# update to get the latest driver
+# update apt to get the latest driver
 sudo apt update
 sudo apt upgrade
 
