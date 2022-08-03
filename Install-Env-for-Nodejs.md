@@ -16,6 +16,16 @@ npm install
 
 ### run the frontend
 ```
+nohup npm run dev >/dev/null 2>&1 & exit
+
+lsof -i
+
+kill -9 <pid|name>
+
+killall -9 <pid|name>
+```
+
+```
 npm run dev
 ```
 
