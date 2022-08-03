@@ -23,3 +23,19 @@ npm run dev
 ```
 node ./server.js
 ```
+
+```
+# using forever to start server.js in backend
+# https://stackoverflow.com/questions/12701259/how-to-make-a-node-js-application-run-permanently
+sudo npm install -g forever
+
+forever server.js
+
+forever start server.js
+
+forever list
+
+forever stop 0
+
+forever restart 0
+```
