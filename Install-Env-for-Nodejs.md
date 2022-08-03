@@ -35,6 +35,10 @@ node ./server.js
 ```
 
 ```
+sudo npm install webpack
+
+sudo npm install webpack-dev-server
+
 # using forever to start server.js in backend
 # https://stackoverflow.com/questions/12701259/how-to-make-a-node-js-application-run-permanently
 sudo npm install -g forever
