@@ -53,3 +53,7 @@ forever stop 0
 
 forever restart 0
 ```
+
+```
+systemctl stop firewalld.service
+```
